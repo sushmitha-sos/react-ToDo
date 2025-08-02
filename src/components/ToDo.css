@@ -1,0 +1,23 @@
+.outerdiv {
+    height:  780px;
+      background-image: linear-gradient(to bottom right, darkblue, lightgreen);
+}
+
+
+
+.inputBar{
+  height: 60px;
+  width: 300px;
+  
+}
+
+.dataList{
+ margin: 10px 600px 10px 600px;
+ text-align: center;
+}
+
+.liData{
+  margin-top: 10px;
+  background-color: rgb(176, 242, 220);
+  font-size: x-large;
+}
